@@ -98,9 +98,9 @@ One business model to test is a freely usable core with a paid hosted team workf
 
 ## Roadmap (not shipped)
 
-1. **Client clarification links:** collect answers to open questions and bring them back into the brief for review.
-2. **Scope history:** compare revisions and restore previous versions after changes.
-3. **Optional AI-assisted extraction:** suggest subtler requirements with source excerpts a reviewer can verify, while retaining the local rules-based workflow.
+1. **Client clarification questionnaire:** turn open questions into a client-facing questionnaire. Clients export their answers; the team imports them and approves each answer before it changes the brief. No account or shared backend.
+2. **Local scope version history:** save versions in the same browser, compare what changed, and restore a previous version. No cross-device sync.
+3. **Deliverable acceptance criteria:** add editable “done when” checks to confirmed deliverables, flag missing checks, and include them in the copied brief.
 
 ## Project status and license
 
